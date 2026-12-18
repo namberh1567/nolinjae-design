@@ -286,7 +286,13 @@
 .hero-grid__cell .noel-wordmark .wordmark-line{transform:scaleY(1.8);transform-origin:center top}
 .hero-grid__cell:hover .symbol-wordmark span{color:inherit!important}
 .noel-wordmark .wordmark-line>span{color:#27B8A8}
-</style></head>
+</style>
+<style id="desktop-logo-scale">
+@media (min-width: 761px) and (hover: hover) and (pointer: fine) {
+  .hero-grid__cell > img, .hero-grid__cell > svg, .hero-grid__cell > .symbol-wordmark { scale: .9; }
+}
+</style>
+</head>
 <body>
 <svg xmlns="http://www.w3.org/2000/svg" width="0" height="0" aria-hidden="true" style="position:absolute;pointer-events:none"><defs>
 <filter id="symbol-hover-white" color-interpolation-filters="sRGB">
