@@ -8,7 +8,7 @@
 <meta name="theme-color" content="#ffffff">
 <meta name="darkreader-lock">
 <title>Nolinjae Studio Worlds</title>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;700;800&family=Cormorant+Garamond:ital,wght@0,600;0,700;1,700&family=Noto+Sans+KR:wght@300;400;500;700;900&family=Syne:wght@600;700;800&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;700;800&amp;family=Cormorant+Garamond:ital,wght@0,600;0,700;1,700&amp;family=Noto+Sans+KR:wght@300;400;500;700;900&amp;family=Syne:wght@600;700;800&amp;display=swap">
 <style>
   :root{
     --bg:#FFFFFF;
@@ -277,6 +277,14 @@
 <style id="logo-render-fix">
 .symbol-wordmark text,.symbol-wordmark tspan{font-family:inherit;font-weight:inherit;font-style:inherit;letter-spacing:inherit;text-rendering:geometricPrecision}
 </style>
+<style id="logo-size-fix">
+.hero-grid__cell .symbol-wordmark {overflow:visible}
+.hero-grid__cell .symbol-wordmark text {font-size:inherit;letter-spacing:inherit;font-kerning:normal}
+.hero-grid__cell .symbol-wordmark text tspan {font-size:inherit}
+</style>
+<script>
+window.addEventListener('load',async()=>{try{await Promise.all([document.fonts.load('700 12px "Cormorant Garamond"'),document.fonts.load('800 12px Syne'),document.fonts.load('700 12px "Noto Sans KR"','회색도시백운리')]);await document.fonts.ready;document.querySelectorAll('.symbol-wordmark').forEach(svg=>{const clone=svg.cloneNode(true);svg.replaceWith(clone)})}catch(e){console.warn('Logo font load',e)}});
+</script>
 </head>
 <body>
 <svg xmlns="http://www.w3.org/2000/svg" width="0" height="0" aria-hidden="true" style="position:absolute;pointer-events:none"><defs>
