@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 108" color="#0A0A0A" role="img" aria-label="맞물린 면으로 만든 포르틀랑 방패 심볼">
+  <path d="M10 16 47 5v42L24 66V30l23-7V5L10 16Z" fill="currentColor"/>
+  <path d="M53 5 90 16v43c0 21-14 36-40 46V69c15-7 22-15 22-28V30l-19-6V5Z" fill="currentColor"/>
+  <path d="M28 70 47 52v49C37 94 31 84 28 70Z" fill="currentColor"/>
+  <path d="M53 38 68 33v14L53 59V38Z" fill="#fff"/>
+</svg>

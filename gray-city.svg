@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" color="#0A0A0A"><defs><mask id="city-line-mask"><rect width="100" height="100" fill="white"/><g fill="none" stroke="black" stroke-width="7"><path d="M12 39C31 23 57 51 88 32"/><path d="M10 59C33 42 61 71 90 51"/><path d="M14 79C38 62 64 87 86 72"/></g></mask></defs>
+<g fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+<g mask="url(#city-line-mask)"><path d="M39 86V22H45V14H59V22H65V86M39 22H65M45 14H59M34 86H70"/><path d="M47 29V33M57 29V33M47 40V44M57 40V44M47 51V55M57 51V55M47 62V66M57 62V66M47 73V77M57 73V77"/></g>
+<path d="M12 39C31 23 57 51 88 32M10 59C33 42 61 71 90 51M14 79C38 62 64 87 86 72"/>
+</g></svg>
