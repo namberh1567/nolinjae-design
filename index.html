@@ -88,7 +88,7 @@
   .hero-grid__cell .symbol-wordmark{position:absolute;left:0;top:68%;width:100%;height:20%;margin:0;padding:0;overflow:visible}
   .symbol-wordmark text{dominant-baseline:alphabetic;text-anchor:middle;fill:currentColor}
   .aquarium-wordmark{font-family:"Syne",sans-serif;font-weight:700;font-size:10.4px;letter-spacing:.09em;color:#163A55}
-  .city-wordmark{font-family:"Noto Sans KR","Malgun Gothic","맑은 고딕",sans-serif;font-weight:700;font-size:10.4px;letter-spacing:.1em;color:#606469}
+  .city-wordmark{font-family:"Malgun Gothic","맑은 고딕","Noto Sans KR",sans-serif;font-weight:700;font-size:10.4px;letter-spacing:.1em;color:#606469}
   .fortlang-wordmark{font-family:"Cormorant Garamond",Georgia,serif;font-weight:700;font-style:italic;font-size:12.2px;letter-spacing:.07em;color:#0A0A0A}
   .fortlang-wordmark text{stroke:currentColor;stroke-width:.16px;stroke-linejoin:round;paint-order:stroke fill}
 
@@ -96,7 +96,7 @@
   .bellini-wordmark{font-family:"Cormorant Garamond",Georgia,serif;font-size:11.2px;font-weight:700;letter-spacing:.07em;color:#1C1C1B}
 
   .hero-grid__cell .daming-symbol{position:absolute;left:50%;top:38%;width:48%;height:auto;transform:translate(-50%,-50%);mix-blend-mode:multiply;filter:url(#daming-ink)}
-  .daming-wordmark{font-family:"Noto Serif KR","Gungsuh","궁서","GungsuhChe",serif;font-size:12.2px;font-weight:400;letter-spacing:.12em;color:#401B23}
+  .daming-wordmark{font-family:"Gungsuh","궁서","GungsuhChe","Noto Serif KR",serif;font-size:12.2px;font-weight:400;letter-spacing:.12em;color:#401B23}
 
   /* ── 섹션 ── */
   section{padding-block:clamp(90px,13vw,190px)}
@@ -235,7 +235,7 @@
 @keyframes avalon-orbit{from{transform:translate(-50%,-50%) rotate(-18deg)}to{transform:translate(-50%,-50%) rotate(342deg)}}
 .hero-grid__cell .avalon-symbol{position:absolute;left:50%;top:38%;width:62.55%;height:62.55%;transform:translate(-50%,-50%);color:#C9AD63;transition:color .38s ease}
 .hero-grid__cell .baekun-sign{position:absolute;left:50%;top:38%;width:72.8%;height:72.8%;transform:translate(-50%,-50%);color:#65735F;transition:color .38s ease;overflow:visible}
-.baekun-wordmark{font-family:"Noto Sans KR","Malgun Gothic","맑은 고딕",sans-serif;font-weight:700;font-size:11px;letter-spacing:.16em;color:#65735F}
+.baekun-wordmark{font-family:"Malgun Gothic","맑은 고딕","Noto Sans KR",sans-serif;font-weight:700;font-size:11px;letter-spacing:.16em;color:#65735F}
 .hero-grid__cell:hover .baekun-sign{color:#fff}
 .hero-grid__cell .dragon-symbol{position:absolute;left:50%;top:38%;width:62%;height:62%;transform:translate(-50%,-50%);color:#382c38;transition:color .38s ease}
 .dragon-wordmark{font-family:"Syne",Georgia,serif;font-size:10px;font-weight:700;letter-spacing:.08em;color:#382c38}
@@ -273,13 +273,9 @@
   }
   html,body,main,.top,.hero-grid{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='4' height='4'%3E%3Crect width='4' height='4' fill='white'/%3E%3C/svg%3E")!important}
 </style>
-<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif+KR:wght@400;700&amp;display=swap"><style id="wordmark-font-fix">
-.hero-grid__cell .symbol-wordmark {shape-rendering:auto;text-rendering:geometricPrecision;-webkit-font-smoothing:antialiased}
-.hero-grid__cell .symbol-wordmark text,.hero-grid__cell .symbol-wordmark tspan {font-family:inherit;font-weight:inherit;font-style:inherit;letter-spacing:inherit;text-rendering:geometricPrecision}
-.hero-grid__cell .daming-wordmark {font-family:"Noto Serif KR",serif}
-.hero-grid__cell .city-wordmark,.hero-grid__cell .baekun-wordmark {font-family:"Noto Sans KR",sans-serif}
-.hero-grid__cell .bellini-wordmark,.hero-grid__cell .fortlang-wordmark,.hero-grid__cell .avalon-wordmark,.hero-grid__cell .dragon-wordmark {font-family:"Cormorant Garamond",Georgia,serif}
-.hero-grid__cell .aquarium-wordmark,.hero-grid__cell .noel-wordmark {font-family:"Syne","Archivo",sans-serif}
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif+KR:wght@400;700&amp;display=swap">
+<style id="logo-render-fix">
+.symbol-wordmark text,.symbol-wordmark tspan{font-family:inherit;font-weight:inherit;font-style:inherit;letter-spacing:inherit;text-rendering:geometricPrecision}
 </style>
 </head>
 <body>
