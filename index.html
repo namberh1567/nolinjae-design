@@ -274,18 +274,19 @@
   html,body,main,.top,.hero-grid{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='4' height='4'%3E%3Crect width='4' height='4' fill='white'/%3E%3C/svg%3E")!important}
 </style>
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif+KR:wght@400;700&amp;display=swap">
-<style id="logo-render-fix">
-.symbol-wordmark text,.symbol-wordmark tspan{font-family:inherit;font-weight:inherit;font-style:inherit;letter-spacing:inherit;text-rendering:geometricPrecision}
-</style>
-<style id="logo-size-fix">
-.hero-grid__cell .symbol-wordmark {overflow:visible}
-.hero-grid__cell .symbol-wordmark text {font-size:inherit;letter-spacing:inherit;font-kerning:normal}
-.hero-grid__cell .symbol-wordmark text tspan {font-size:inherit}
-</style>
-<script>
-window.addEventListener('load',async()=>{try{await Promise.all([document.fonts.load('700 12px "Cormorant Garamond"'),document.fonts.load('800 12px Syne'),document.fonts.load('700 12px "Noto Sans KR"','회색도시백운리')]);await document.fonts.ready;document.querySelectorAll('.symbol-wordmark').forEach(svg=>{const clone=svg.cloneNode(true);svg.replaceWith(clone)})}catch(e){console.warn('Logo font load',e)}});
-</script>
-</head>
+
+
+
+<style id="native-wordmark">
+.hero-grid__cell{container-type:inline-size}
+.hero-grid__cell .symbol-wordmark{display:flex;flex-direction:column;align-items:center;justify-content:flex-start;padding-top:4cqw;box-sizing:border-box;line-height:1.08;white-space:nowrap;text-align:center;font-size:10.4cqw}
+.hero-grid__cell .daming-wordmark,.hero-grid__cell .fortlang-wordmark{font-size:12.2cqw}
+.hero-grid__cell .bellini-wordmark,.hero-grid__cell .dragon-wordmark{font-size:11.2cqw}
+.hero-grid__cell .avalon-wordmark,.hero-grid__cell .baekun-wordmark{font-size:11cqw}
+.hero-grid__cell .noel-wordmark .wordmark-line{transform:scaleY(1.8);transform-origin:center top}
+.hero-grid__cell:hover .symbol-wordmark span{color:inherit!important}
+.noel-wordmark .wordmark-line>span{color:#27B8A8}
+</style></head>
 <body>
 <svg xmlns="http://www.w3.org/2000/svg" width="0" height="0" aria-hidden="true" style="position:absolute;pointer-events:none"><defs>
 <filter id="symbol-hover-white" color-interpolation-filters="sRGB">
@@ -346,18 +347,18 @@ window.addEventListener('load',async()=>{try{await Promise.all([document.fonts.l
         <li class="hero-grid__cell" data-cell="4"><!-- 아이콘 4: <img src="icons/icon-04.svg" alt="아이콘 설명"> --><a class="cell-page-link" href="pages/world-4.html" aria-label="WORLD 04 페이지 열기"></a></li>
         <li class="hero-grid__cell" data-cell="5"><!-- 아이콘 5: <img src="icons/icon-05.svg" alt="아이콘 설명"> --><a class="cell-page-link" href="pages/world-5.html" aria-label="WORLD 05 페이지 열기"></a></li>
         <li class="hero-grid__cell" data-cell="6"><!-- 아이콘 6: <img src="icons/icon-06.svg" alt="아이콘 설명"> --><a class="cell-page-link" href="pages/world-6.html" aria-label="WORLD 06 페이지 열기"></a></li>
-        <li class="hero-grid__cell" data-cell="7"><img class="daming-symbol" src="daming-symbol.png" alt="부적을 붙인 강시 심볼"><svg class="symbol-wordmark daming-wordmark" viewBox="0 0 100 20" aria-label="대명" role="img"><text x="50" y="14" lang="ko">大 明</text></svg><a class="cell-page-link" href="pages/daming.html" aria-label="大明 페이지 열기"></a></li>
+        <li class="hero-grid__cell" data-cell="7"><img class="daming-symbol" src="daming-symbol.png" alt="부적을 붙인 강시 심볼"><div class="symbol-wordmark daming-wordmark" aria-label="대명" role="img"><span class="wordmark-line">大 明</span></div><a class="cell-page-link" href="pages/daming.html" aria-label="大明 페이지 열기"></a></li>
         <li class="hero-grid__cell" data-cell="8"><svg class="aquarium-logo aquarium-concept city-concept" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" role="img" aria-labelledby="city-symbol-title"><title id="city-symbol-title">회색도시 — 연기와 빌딩의 라인 심볼</title><defs><mask id="city-line-mask"><rect width="100" height="100" fill="white"/><g fill="none" stroke="black" stroke-width="7"><path class="city-wind city-wind--1" d="M12 39C31 23 57 51 88 32"/><path class="city-wind city-wind--2" d="M10 59C33 42 61 71 90 51"/><path class="city-wind city-wind--3" d="M14 79C38 62 64 87 86 72"/></g></mask></defs>
 <g fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round">
 <g mask="url(#city-line-mask)"><path d="M39 86V22H45V14H59V22H65V86M39 22H65M45 14H59M34 86H70"/><path d="M47 29V33M57 29V33M47 40V44M57 40V44M47 51V55M57 51V55M47 62V66M57 62V66M47 73V77M57 73V77"/></g>
 <path class="city-wind city-wind--1" d="M12 39C31 23 57 51 88 32"/><path class="city-wind city-wind--2" d="M10 59C33 42 61 71 90 51"/><path class="city-wind city-wind--3" d="M14 79C38 62 64 87 86 72"/>
-</g></svg><svg class="symbol-wordmark city-wordmark" viewBox="0 0 100 20" aria-label="회 색 도 시" role="img"><text x="50" y="14">회 색 도 시</text></svg><a class="cell-page-link" href="pages/gray-city.html" aria-label="회색도시 페이지 열기"></a></li>
-        <li class="hero-grid__cell" data-cell="9"><svg class="baekun-sign" viewBox="0 0 100 100" role="img" aria-label="백운리 시골 버스 정류장"><g stroke="#574438" stroke-linecap="round" stroke-linejoin="round"><path d="M11 37 Q29 31 47 23 Q66 31 85 37 L82 41 Q65 36 47 29 Q29 36 14 41Z" fill="#574438" stroke-width="1"/><path d="M20 41V70 M75 40V70 M15 71H83" fill="none" stroke-width="1.8"/><path d="M26 43H68V56H26Z" fill="#574438" stroke-width="1"/><path d="M27 61H65 M30 62V68 M62 62V68" fill="none" stroke-width="2"/><path d="M84 44V70 M80 70H88" fill="none" stroke-width="1.2"/><circle cx="84" cy="42" r="4" fill="#a48b69" stroke-width="1.2"/></g><text x="47" y="53" text-anchor="middle" font-family="serif" font-size="10" fill="#fff">白雲里</text></svg><svg class="symbol-wordmark baekun-wordmark" viewBox="0 0 100 20" style="color:#574438" aria-label="백운리" role="img"><text x="50" y="14">백운리</text></svg><a class="cell-page-link" href="pages/world-9.html" aria-label="백운리 페이지 열기"></a></li>
+</g></svg><div class="symbol-wordmark city-wordmark" aria-label="회 색 도 시" role="img"><span class="wordmark-line">회 색 도 시</span></div><a class="cell-page-link" href="pages/gray-city.html" aria-label="회색도시 페이지 열기"></a></li>
+        <li class="hero-grid__cell" data-cell="9"><svg class="baekun-sign" viewBox="0 0 100 100" role="img" aria-label="백운리 시골 버스 정류장"><g stroke="#574438" stroke-linecap="round" stroke-linejoin="round"><path d="M11 37 Q29 31 47 23 Q66 31 85 37 L82 41 Q65 36 47 29 Q29 36 14 41Z" fill="#574438" stroke-width="1"/><path d="M20 41V70 M75 40V70 M15 71H83" fill="none" stroke-width="1.8"/><path d="M26 43H68V56H26Z" fill="#574438" stroke-width="1"/><path d="M27 61H65 M30 62V68 M62 62V68" fill="none" stroke-width="2"/><path d="M84 44V70 M80 70H88" fill="none" stroke-width="1.2"/><circle cx="84" cy="42" r="4" fill="#a48b69" stroke-width="1.2"/></g><text x="47" y="53" text-anchor="middle" font-family="serif" font-size="10" fill="#fff">白雲里</text></svg><div class="symbol-wordmark baekun-wordmark" style="color:#574438" aria-label="백운리" role="img"><span class="wordmark-line">백운리</span></div><a class="cell-page-link" href="pages/world-9.html" aria-label="백운리 페이지 열기"></a></li>
         <li class="hero-grid__cell" data-cell="10"><!-- 아이콘 10: <img src="icons/icon-10.svg" alt="아이콘 설명"> --><a class="cell-page-link" href="pages/world-10.html" aria-label="WORLD 10 페이지 열기"></a></li>
         <li class="hero-grid__cell" data-cell="11"><!-- 아이콘 11: <img src="icons/icon-11.svg" alt="아이콘 설명"> --><a class="cell-page-link" href="pages/world-11.html" aria-label="WORLD 11 페이지 열기"></a></li>
         <li class="hero-grid__cell" data-cell="12">
   <svg class="bellini-symbol" viewBox="500 170 440 760" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="벨리니 가문의 반쪽 늑대 심볼" overflow="hidden"><image href="bellini-concept-02.png" width="1254" height="1254"/></svg>
-  <svg class="symbol-wordmark bellini-wordmark" viewBox="0 0 100 20" aria-label="Famiglia Bellini" role="img"><text x="50" y="14">FAMIGLIA</text><text x="50" y="26">BELLINI</text></svg>
+  <div class="symbol-wordmark bellini-wordmark" aria-label="Famiglia Bellini" role="img"><span class="wordmark-line">FAMIGLIA</span><span class="wordmark-line">BELLINI</span></div>
 <a class="cell-page-link" href="pages/bellini.html" aria-label="FAMIGLIA BELLINI 페이지 열기"></a></li>
         <li class="hero-grid__cell" data-cell="13">
         <img class="aquarium-logo aquarium-concept" src="aquarium-whale-clean.png" alt="원형 몸통과 물결이 이어지는 고래 심볼">
@@ -368,11 +369,11 @@ window.addEventListener('load',async()=>{try{await Promise.all([document.fonts.l
           <circle class="whale-spout__drop whale-spout__drop--4" cx="32" cy="12" r="2.3"/>
           <circle class="whale-spout__drop whale-spout__drop--5" cx="39" cy="19" r="1.5"/>
         </svg>
-        <svg class="symbol-wordmark aquarium-wordmark" viewBox="0 0 100 20" aria-label="AQUARIUM" role="img"><text x="50" y="14">AQUARIUM</text></svg>
+        <div class="symbol-wordmark aquarium-wordmark" aria-label="AQUARIUM" role="img"><span class="wordmark-line">AQUARIUM</span></div>
         <a class="cell-page-link" href="pages/aquarium.html" aria-label="AQUARIUM 페이지 열기"></a></li>
         <li class="hero-grid__cell" data-cell="14">
           <img class="shield-symbol" src="portlang-shield.png" alt="백합과 왕관 형태를 합친 포르틀랑 방패 문장">
-          <svg class="symbol-wordmark fortlang-wordmark" viewBox="0 0 100 20" aria-label="PORTLANG" role="img"><text x="50" y="14">PORTLANG</text></svg>
+          <div class="symbol-wordmark fortlang-wordmark" aria-label="PORTLANG" role="img"><span class="wordmark-line">PORTLANG</span></div>
         <a class="cell-page-link" href="pages/portlang.html" aria-label="PORTLANG 페이지 열기"></a></li>
         <li class="hero-grid__cell" data-cell="15"><!-- 아이콘 15: <img src="icons/icon-15.svg" alt="아이콘 설명"> --><a class="cell-page-link" href="pages/world-15.html" aria-label="WORLD 15 페이지 열기"></a></li>
         <li class="hero-grid__cell" data-cell="16"><!-- 아이콘 16: <img src="icons/icon-16.svg" alt="아이콘 설명"> --><a class="cell-page-link" href="pages/world-16.html" aria-label="WORLD 16 페이지 열기"></a></li>
@@ -385,16 +386,16 @@ window.addEventListener('load',async()=>{try{await Promise.all([document.fonts.l
             <circle cx="68" cy="67" r="3.3" fill="currentColor"/>
             <path d="M22 50C29 45 35 43 42 43M58 57C66 57 73 54 79 49" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
           </svg>
-          <svg class="symbol-wordmark avalon-wordmark" viewBox="0 0 100 20" aria-label="AVALON" role="img"><text x="50" y="14">AVALON</text></svg>
+          <div class="symbol-wordmark avalon-wordmark" aria-label="AVALON" role="img"><span class="wordmark-line">AVALON</span></div>
           <a class="cell-page-link" href="pages/world-17.html" aria-label="AVALON 페이지 열기"></a>
         </li>
-        <li class="hero-grid__cell" data-cell="18"><svg class="dragon-symbol" viewBox="0 0 100 100" role="img" aria-label="자주색 용의 눈"><path d="M9 51 Q28 30 51 34 Q75 34 92 47 Q72 66 48 66 Q25 66 9 51Z" fill="currentColor"/><path d="M18 50 Q34 39 51 40 Q71 39 83 48 Q66 60 49 60 Q31 60 18 50Z" fill="#fff"/><path d="M50 39 Q59 46 55 53 Q53 58 50 61 Q45 55 45 49 Q45 44 50 39Z" fill="currentColor"/><g fill="none" stroke="currentColor" stroke-linecap="round"><path d="M12 42 Q30 25 52 29 Q73 29 87 39 M18 60 Q36 74 56 71 Q73 70 85 58" stroke-width="2"/><path d="M13 49 Q6 48 4 43 M83 46 Q92 43 96 36" stroke-width="1.4"/></g></svg><svg class="symbol-wordmark dragon-wordmark" viewBox="0 0 100 20" aria-label="DRAGON SAGA" role="img"><text x="50" y="14">DRAGON</text><text x="50" y="26">SAGA</text></svg><a class="cell-page-link" href="pages/world-18.html" aria-label="DRAGON SAGA 페이지 열기"></a></li>
+        <li class="hero-grid__cell" data-cell="18"><svg class="dragon-symbol" viewBox="0 0 100 100" role="img" aria-label="자주색 용의 눈"><path d="M9 51 Q28 30 51 34 Q75 34 92 47 Q72 66 48 66 Q25 66 9 51Z" fill="currentColor"/><path d="M18 50 Q34 39 51 40 Q71 39 83 48 Q66 60 49 60 Q31 60 18 50Z" fill="#fff"/><path d="M50 39 Q59 46 55 53 Q53 58 50 61 Q45 55 45 49 Q45 44 50 39Z" fill="currentColor"/><g fill="none" stroke="currentColor" stroke-linecap="round"><path d="M12 42 Q30 25 52 29 Q73 29 87 39 M18 60 Q36 74 56 71 Q73 70 85 58" stroke-width="2"/><path d="M13 49 Q6 48 4 43 M83 46 Q92 43 96 36" stroke-width="1.4"/></g></svg><div class="symbol-wordmark dragon-wordmark" aria-label="DRAGON SAGA" role="img"><span class="wordmark-line">DRAGON</span><span class="wordmark-line">SAGA</span></div><a class="cell-page-link" href="pages/world-18.html" aria-label="DRAGON SAGA 페이지 열기"></a></li>
         <li class="hero-grid__cell" data-cell="19">
           <svg class="noel-symbol" viewBox="230 145 795 775" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="NOEL 민트 궤도 심볼" overflow="hidden">
             <defs><filter id="noel-mint" color-interpolation-filters="sRGB"><feColorMatrix type="saturate" values="0"/><feComponentTransfer><feFuncR type="discrete" tableValues="0.152941 1"/><feFuncG type="discrete" tableValues="0.721569 1"/><feFuncB type="discrete" tableValues="0.658824 1"/></feComponentTransfer></filter></defs>
             <image href="noel-symbol.png" width="1254" height="1254" filter="url(#noel-mint)"/>
           </svg>
-          <svg class="symbol-wordmark noel-wordmark" viewBox="0 0 100 20" aria-label="NOEL" role="img"><text x="50" y="14" transform="translate(0 -8) scale(1 1.8)">NO<tspan style="fill:#27B8A8">E</tspan>L</text></svg>
+          <div class="symbol-wordmark noel-wordmark" aria-label="NOEL" role="img"><span class="wordmark-line">NO<span style="fill:#27B8A8">E</span>L</span></div>
         <a class="cell-page-link" href="pages/noel.html" aria-label="NOEL 페이지 열기"></a></li>
         <li class="hero-grid__cell" data-cell="20"><!-- 아이콘 20: <img src="icons/icon-20.svg" alt="아이콘 설명"> --><a class="cell-page-link" href="pages/world-20.html" aria-label="WORLD 20 페이지 열기"></a></li>
         <li class="hero-grid__cell" data-cell="21"><!-- 아이콘 21: <img src="icons/icon-21.svg" alt="아이콘 설명"> --><a class="cell-page-link" href="pages/world-21.html" aria-label="WORLD 21 페이지 열기"></a></li>
